@@ -4,7 +4,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : João Victor Cardoso Mendonça
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1383
-Data        : Nao lembro
+Data        : 22/08/2026
 Objetivo    : Ver se o Sudoku está correto.
 Dificuldade : Alinhar os 4 fors na função teste_blocos.
 Uso de IA   : Ajudou com a função teste_blocos.

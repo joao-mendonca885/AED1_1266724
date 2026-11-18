@@ -6,7 +6,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : João Victor Cardoso Mendonça
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1340
-Data        : 17/09/2026
+Data        : 14/09/2026
 Objetivo    : Adivinhar a estrutura de dados utilizada.
 Dificuldade : Fazer a função da fila de prioridade.
 Uso de IA   : Ajudou com erros de sintaxe e com a função da fila de prioridade.

@@ -1,10 +1,11 @@
 #include <stdio.h>
+#include <stdlib.h>
 /* --------------------------------------------------------------------------
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : João Victor Cardoso Mendonça
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1080
-Data        : Nao lembro
+Data        : 27/08/2026
 Objetivo    : Maior elemento de um vetor.
 Dificuldade : Nenhuma especial.
 Uso de IA   : Nada

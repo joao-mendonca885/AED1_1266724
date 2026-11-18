@@ -2,6 +2,16 @@
 #include <stdlib.h>
 #include <string.h>
 // Consider that will not be repeated elements in the tree.
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : João Victor Cardoso Mendonça
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1200
+Data        : 25/10/2026
+Objetivo    : Implementar uma árvore binária de busca de letras com inserção, pesquisa e percursos infixo, prefixo e pós-fixo.
+Dificuldade : Nenhuma especial.
+Uso de IA   : Erros de sintaxe e de comilação
+-------------------------------------------------------------------------- */ 
 int primeiro;
 
 typedef struct no{

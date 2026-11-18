@@ -7,6 +7,16 @@ typedef struct no{
     struct no *dir;
 }no;
 
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : João Victor Cardoso Mendonça
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1466
+Data        : 25/10/2026
+Objetivo    : Montar uma árvore binária de busca e imprimir seus elementos por nível (percurso em largura).
+Dificuldade : Implementar o percurso em largura, pois não sabia como fazer isso.
+Uso de IA   : Ajuda com dicas e desenvolvimento da ideia
+-------------------------------------------------------------------------- */ 
 
 void inserir(int valor, no *r){
     no *new = malloc(sizeof(no));

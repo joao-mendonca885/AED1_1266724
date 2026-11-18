@@ -1,6 +1,16 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : João Victor Cardoso Mendonça
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1195
+Data        : 24/10/2026
+Objetivo    : implementar PRE, IN, POS ORDER.
+Dificuldade : função inserir
+Uso de IA   : Ajudou com erros de sintaxe e na identificação de erros pontuais
+-------------------------------------------------------------------------- */ 
 typedef struct no{
     int conteudo;
     struct no *esq;

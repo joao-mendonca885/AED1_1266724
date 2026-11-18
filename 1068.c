@@ -3,8 +3,8 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : João Victor Cardoso Mendonça
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1068
-Data        : 05/09/2026
-Objetivo    : Cartas descartadas e cartas restantes.
+Data        : 06/09/2026
+Objetivo    : Verificar se os parênteses de cada expressão estão balanceados, usando uma pilha.
 Dificuldade : linha 40, não sabia como implementar o EOF. Linha 35, estava retornando 1 ao invés de j == 0.
 Uso de IA   : Uso de IA quando meu código não dava certo e eu não sabia o por que.
 -------------------------------------------------------------------------- */
@@ -12,6 +12,7 @@ Uso de IA   : Uso de IA quando meu código não dava certo e eu não sabia o por
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+
 
 // Ideia desse algorítimo é o mesmo que eu fiz em python
 

@@ -5,8 +5,8 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : João Victor Cardoso Mendonça
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1110
-Data        : 03/09/2026
-Objetivo    : Cartas descartadas e cartas restantes.
+Data        : 30/08/2026
+Objetivo    : Simular o descarte de cartas com uma fila e mostrar as cartas descartadas e a carta restante.
 Dificuldade : Sintaxe, me confundi bastante com ponteiro para ponteiro.
 Uso de IA   : Uso de IA para correção de sintaxe, desenvolvimento da lógica e explicação dos pontos de dúvida.
 -------------------------------------------------------------------------- */

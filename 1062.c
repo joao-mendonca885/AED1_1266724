@@ -7,7 +7,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : João Victor Cardoso Mendonça
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1062
-Data        : 17/09/2026
+Data        : 01/10/2026
 Objetivo    : Saber se é possível organizar os vagoes de um trem, usando um desvio como pilha.
 Dificuldade : erros pontuais como a variavel do indice do vetor estourando e casos em que o usuario digita 0 duas vezes seguidas.
 Uso de IA   : Ajudou com erros de sintaxe e na identificação de erros pontuais, como os dois casos citados acima.

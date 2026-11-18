@@ -3,6 +3,16 @@
 #include <string.h>
 /* Aprendizados:
 */
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : João Victor Cardoso Mendonça
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1770
+Data        : 24/09/2026
+Objetivo    : Converter expressões da notação infixa para a pós-fixa, usando uma pilha de operadores.
+Dificuldade : Lógica para a resolução
+Uso de IA   : Ajuda com a implementação da lógica
+-------------------------------------------------------------------------- */ 
 
 /* Ordem de precedência dos operadores
 / 1. ()

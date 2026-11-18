@@ -4,7 +4,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : João Victor Cardoso Mendonça
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1194
-Data        : 24/09/2026
+Data        : 24/10/2026
 Objetivo    : Transformar uma árvore binária de pré-fixo e infixo para pós-fixo.
 Dificuldade : Encontrar o padrão de pré-fixo e infixo para gerar o pós-fixo.
 Uso de IA   : Ajudou a encontrar esse padrão com dicas.
