@@ -10,6 +10,10 @@ Dificuldade : Encontrar o padrão de pré-fixo e infixo para gerar o pós-fixo.
 Uso de IA   : Ajudou a encontrar esse padrão com dicas.
 -------------------------------------------------------------------------- */ 
 
+//pre: (root, left, right)
+//in: (left, root, right)
+//pos: (left, right, root)
+
 char pre[60], in[60];
 int pos; // índice atual no pré-fixo
 

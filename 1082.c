@@ -7,8 +7,8 @@ Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1082
 Data        : 10/11/2026
 Objetivo    : Encontrar e listar os componentes conexos de um grafo não direcionado.
-Dificuldade : 
-Uso de IA   : 
+Dificuldade : Implementar o BFS
+Uso de IA   : Ajuda nas estruturas de dados e na implementação do BFS
 -------------------------------------------------------------------------- */ 
 
 // matriz de adjascencia
