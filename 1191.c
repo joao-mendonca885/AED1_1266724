@@ -12,7 +12,7 @@ Objetivo    : retornar o pos-order.
 Dificuldade : Nenhuma em especial.
 Uso de IA   : Ajuda com sintaxe.
 -------------------------------------------------------------------------- */ 
-char pre[26], in[26];
+char pre[30], in[30];
 int pos_idx = 0;
 
 void pos(int ini, int fim){
